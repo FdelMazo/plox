@@ -90,4 +90,40 @@ var a = "global";
    assert(ret_a(), "global");
 }
 
+print "--- ASSIGNMENT AS EXPRESSION ---";
+var p;
+var q;
+assert(p, nil);
+p = q = 3;
+assert(p, 3);
+assert(q, 3);
+
+print "--- FIRST CLASS FUNCTIONS ---";
+fun sumar(a) {
+    fun sumar_a(b) {
+        return a + b;
+    }
+    return sumar_a;
+}
+assert(sumar(1)(2), 3);
+
+print "--- RETURN INSIDE LOOP ---";
+fun hasta_tres() {
+    var i = 0;
+    for (;;) {
+        if (i == 3) return i;
+        i = i + 1;
+    }
+}
+assert(hasta_tres(), 3);
+
+print "--- LOCAL RECURSION ---";
+{
+    fun fact(n) {
+        if (n <= 1) return 1;
+        return n * fact(n - 1);
+    }
+    assert(fact(5), 120);
+}
+
 print "FIN";
