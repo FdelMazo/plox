@@ -24,12 +24,36 @@ print "--- STRINGS ---";
 assert("hola", "hola");
 assert("hola" + "chau", "holachau");
 
+print "--- EQUALITY ---";
+assert(1 == 1, true);
+assert(1 == 2, false);
+assert(1 != 1, false);
+assert(1 != 2, true);
+assert(0 == false, false);
+assert(1 == true, false);
+assert(1 == "1", false);
+
+print "--- TRUTHINESS ---";
+assert(!!0, true);
+assert(!0, false);
+assert(!!"", true);
+assert(!"", false);
+assert(!!nil, false);
+
 print "--- BOOLEAN LOGIC ---";
-assert(true or false, true);
-assert(true and false, false);
 assert(!true, false);
-assert(true or nil, true);
-assert(true and nil, nil);
+assert(!false, true);
+
+assert(true or true, true);
+assert(true or false, true);
+assert(false or true, true);
+assert(false or false, false);
+
+assert(true and true, true);
+assert(true and false, false);
+assert(false and true, false);
+assert(false and false, false);
+
 assert(1 - (2 * 3) < 4 == true, true);
 
 print "FIN";
