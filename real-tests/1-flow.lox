@@ -38,4 +38,13 @@ if (match == 5) {
     print "ERROR";
 }
 
+var i = "afuera";
+for (var i = 0; i < 2; i = i + 1) {}
+
+if (i == "afuera") {
+    print "OK";
+} else {
+    print "ERROR";
+}
+
 print "FIN";
