@@ -66,3 +66,5 @@ assert(minsky_even(2), 1);
 assert(minsky_even(3), 0);
 assert(minsky_even(4), 1);
 assert(minsky_even(5), 0);
+
+print "FIN";

@@ -31,3 +31,5 @@ assert(!true, false);
 assert(true or nil, true);
 assert(true and nil, nil);
 assert(1 - (2 * 3) < 4 == true, true);
+
+print "FIN";

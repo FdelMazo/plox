@@ -37,3 +37,5 @@ if (match == 5) {
 } else {
     print "ERROR";
 }
+
+print "FIN";

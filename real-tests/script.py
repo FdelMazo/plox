@@ -20,7 +20,7 @@ for lox_file in filter(lambda f: f.endswith(".lox"), sorted(os.listdir(currentdi
     print(out)
     print()
 
-    if "ERROR".lower() in out.lower():
+    if "ERROR".lower() in out.lower() or "FIN" not in out.splitlines():
         print(" -------- ")
         print("|  ERROR  |")
         print(" -------- ")
