@@ -1,8 +1,8 @@
 fun assert(input, expected) {
-    if (input != expected) {
-        print "ERROR";
-    } else {
+    if (input == expected) {
         print "OK";
+    } else {
+        print "ERROR";
     }
 }
 

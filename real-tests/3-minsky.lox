@@ -1,3 +1,11 @@
+fun assert(input, expected) {
+    if (input == expected) {
+        print "OK";
+    } else {
+        print "ERROR";
+    }
+}
+
 // https://esolangs.org/wiki/Minsky_machine
 // Una Minsky Machine es una computadora de dos registros, turing completa,
 // que requiere muy poco para ser simulada: con solo poder incrementar, decrementar
@@ -49,14 +57,6 @@ fun minsky_even(n) {
     }
 
     return r0;
-}
-
-fun assert(input, expected) {
-    if (input != expected) {
-        print "ERROR";
-    } else {
-        print "OK";
-    }
 }
 
 print "--- MINSKY MACHINE ---";
